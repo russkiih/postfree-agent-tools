@@ -61,6 +61,12 @@ Both servers have the same 10 tools: `list_channels`, `list_media`, `import_medi
 
 For better results, give your agent the skill in [skills/postfree/SKILL.md](skills/postfree/SKILL.md).
 
+## Try it on Glama
+
+[![postfree-agent-tools MCP server](https://glama.ai/mcp/servers/russkiih/postfree-agent-tools/badges/score.svg)](https://glama.ai/mcp/servers/russkiih/postfree-agent-tools)
+
+On the [Glama listing](https://glama.ai/mcp/servers/russkiih/postfree-agent-tools) you can browse the server's tools and check its quality score. You can also test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you install it.
+
 ## CLI
 
 Set `POSTFREE_API_KEY` first. `--to` takes channel ids or network names (a network means all its connected channels). `--media` takes a media id or a **public URL**, which is imported first; local files are not uploaded. TikTok direct posts need a privacy level that **you** choose with `--privacy`, or `--inbox` to send the video to your TikTok drafts.
