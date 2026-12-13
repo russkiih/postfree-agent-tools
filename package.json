@@ -1,0 +1,60 @@
+{
+  "name": "@postfree/postfree",
+  "version": "0.1.0",
+  "description": "Post to TikTok, YouTube Shorts, X, LinkedIn, Bluesky and more from your AI agent, script or terminal. SDK, CLI and MCP server for Postfree.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "bin": {
+    "postfree": "dist/cli.js",
+    "postfree-mcp": "dist/mcp.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "postbuild": "node -e \"for (const f of ['dist/cli.js','dist/mcp.js']) { try { require('fs').chmodSync(f, 0o755) } catch {} }\"",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "tiktok",
+    "social-media",
+    "scheduler",
+    "youtube-shorts",
+    "claude",
+    "postfree"
+  ],
+  "homepage": "https://postfree.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/russkiih/postfree-agent-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/russkiih/postfree-agent-tools/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.0"
+  }
+}

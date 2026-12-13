@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "postfree": {
+      "command": "npx",
+      "args": ["-y", "-p", "@postfree/postfree", "postfree-mcp"],
+      "env": { "POSTFREE_API_KEY": "pf_your_key_here" }
+    }
+  }
+}
